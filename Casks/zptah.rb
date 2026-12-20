@@ -1,6 +1,6 @@
 cask "zptah" do
-  version "0.3.8"
-  sha256 "9332960d74dc53f414191b2e3927dcd0eb4a0261544f116a92d7923b4021cf5a"
+  version "0.3.9"
+  sha256 "12169db5d0936eb1901e33f88d487ed5c84f94ec4d6bc28f4ec17d4a6c08196e"
 
   url "https://github.com/hhoangg/zptah/releases/download/native-v#{version}/zptah_#{version}_aarch64.zip"
   name "zptah"
